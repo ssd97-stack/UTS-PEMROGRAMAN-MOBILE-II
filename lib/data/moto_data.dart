@@ -1,0 +1,58 @@
+import '../model/moto.dart';
+
+final List<Moto> motoList = [
+  const Moto(
+    id: '1',
+    name: 'CBR150R',
+    brand: 'Honda',
+    category: 'Sport',
+    engine: '150cc',
+    description: 'Motor sport full fairing dari Honda.',
+    imageUrl: 'assets/images/Honda CBR 150-R.jpeg',
+  ),
+  const Moto(
+    id: '2',
+    name: 'R15',
+    brand: 'Yamaha',
+    category: 'Sport',
+    engine: '155cc',
+    description: 'Motor sport dengan teknologi VVA.',
+    imageUrl: 'assets/images/YAMAHA R15.jpeg',
+  ),
+  const Moto(
+    id: '3',
+    name: 'Ninja 250',
+    brand: 'Kawasaki',
+    category: 'Sport',
+    engine: '250cc',
+    description: 'Motor sport bermesin dua silinder.',
+    imageUrl: 'assets/images/Ninja 250.jpeg',
+  ),
+  const Moto(
+    id: '4',
+    name: 'Vario 160',
+    brand: 'Honda',
+    category: 'Matic',
+    engine: '160cc',
+    description: 'Skuter matic dengan desain modern.',
+    imageUrl: 'assets/images/Vario 160.jpeg',
+  ),
+  const Moto(
+    id: '5',
+    name: 'NMAX',
+    brand: 'Yamaha',
+    category: 'Matic',
+    engine: '155cc',
+    description: 'Skuter premium untuk kenyamanan berkendara.',
+    imageUrl: 'assets/images/Yamaha NMax.jpeg',
+  ),
+  const Moto(
+    id: '6',
+    name: 'GSX-R150',
+    brand: 'Suzuki',
+    category: 'Sport',
+    engine: '150cc',
+    description: 'Motor sport dengan desain aerodinamis.',
+    imageUrl: 'assets/images/GSX-R150 .jpeg',
+  ),
+];
